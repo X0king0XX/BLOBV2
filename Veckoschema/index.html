@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veckoschema</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Veckoschema</h1>
+        <div class="schedule-container">
+            <!-- Tidskolumn -->
+            <div class="time-column">
+                <div class="header-cell">Tid</div>
+                <div class="time-slot">08:00</div>
+                <div class="time-slot">09:00</div>
+                <div class="time-slot">10:00</div>
+                <div class="time-slot">11:00</div>
+                <div class="time-slot">12:00</div>
+                <div class="time-slot">13:00</div>
+                <div class="time-slot">14:00</div>
+                <div class="time-slot">15:00</div>
+                <div class="time-slot">16:00</div>
+            </div>
+
+            <!-- Veckoschema grid -->
+            <div class="week-grid">
+                <!-- Dagar header -->
+                <div class="day-header">
+                    <div class="day-name">mån</div>
+                    <div class="day-number">4</div>
+                </div>
+                <div class="day-header">
+                    <div class="day-name">tis</div>
+                    <div class="day-number">5</div>
+                </div>
+                <div class="day-header">
+                    <div class="day-name">ons</div>
+                    <div class="day-number">6</div>
+                </div>
+                <div class="day-header">
+                    <div class="day-name">tors</div>
+                    <div class="day-number">7</div>
+                </div>
+                <div class="day-header">
+                    <div class="day-name">fre</div>
+                    <div class="day-number">8</div>
+                </div>
+
+                <!-- Måndag 4/5 -->
+                <div class="day-column">
+                    <div class="event" style="grid-row: 2 / 3;">
+                        <div class="event-title">NAKNAKO1a1</div>
+                        <div class="event-time">08:30 - 09:30</div>
+                        <div class="event-room">Sal: 1</div>
+                    </div>
+                    <div class="event" style="grid-row: 3 / 5;">
+                        <div class="event-title">SVEA1000X</div>
+                        <div class="event-time">09:35 - 10:45</div>
+                        <div class="event-room">Sal: 13</div>
+                    </div>
+                    <div class="event" style="grid-row: 6 / 7;">
+                        <div class="event-title">Mentorsstid</div>
+                        <div class="event-time">13:00 - 13:30</div>
+                        <div class="event-room">Sal: 13</div>
+                    </div>
+                    <div class="event" style="grid-row: 7 / 8;">
+                        <div class="event-title">Matematik/NO - Studietid</div>
+                        <div class="event-time">13:40 - 14:40</div>
+                        <div class="event-room">Sal: 8, 7</div>
+                    </div>
+                </div>
+
+                <!-- Tisdag 5/5 -->
+                <div class="day-column">
+                    <div class="event" style="grid-row: 4 / 6;">
+                        <div class="event-title">WEBB1000X</div>
+                        <div class="event-time">11:10 - 12:15</div>
+                        <div class="event-room">Sal: 14</div>
+                    </div>
+                    <div class="event" style="grid-row: 6 / 8;">
+                        <div class="event-title">MATE1A00X</div>
+                        <div class="event-time">12:25 - 13:25</div>
+                        <div class="event-room">Sal: 2</div>
+                    </div>
+                    <div class="event" style="grid-row: 8 / 10;">
+                        <div class="event-title">NAKNAKO1a1</div>
+                        <div class="event-time">13:40 - 15:00</div>
+                        <div class="event-room">Sal: 6</div>
+                    </div>
+                </div>
+
+                <!-- Onsdag 6/5 -->
+                <div class="day-column">
+                    <div class="event" style="grid-row: 2 / 3;">
+                        <div class="event-title">IDRO1000X</div>
+                        <div class="event-time">08:30 - 09:50</div>
+                        <div class="event-room">Sal: Visätra sportcenter</div>
+                    </div>
+                    <div class="event" style="grid-row: 6 / 8;">
+                        <div class="event-title">MATE1A00X</div>
+                        <div class="event-time">12:25 - 13:25</div>
+                        <div class="event-room">Sal: 2</div>
+                    </div>
+                    <div class="event" style="grid-row: 8 / 10;">
+                        <div class="event-title">SVEA1000X</div>
+                        <div class="event-time">13:40 - 15:00</div>
+                        <div class="event-room">Sal: 6</div>
+                    </div>
+                </div>
+
+                <!-- Torsdag 7/5 -->
+                <div class="day-column">
+                    <div class="event" style="grid-row: 5 / 7;">
+                        <div class="event-title">WEBB1000X</div>
+                        <div class="event-time">11:40 - 12:55</div>
+                        <div class="event-room">Sal: 13</div>
+                    </div>
+                </div>
+
+                <!-- Fredag 8/5 -->
+                <div class="day-column">
+                    <div class="event" style="grid-row: 2 / 3;">
+                        <div class="event-title">MATE1A00X</div>
+                        <div class="event-time">09:00 - 10:10</div>
+                        <div class="event-room">Sal: 1</div>
+                    </div>
+                    <div class="event" style="grid-row: 6 / 8;">
+                        <div class="event-title">IDRO1000X</div>
+                        <div class="event-time">12:35 - 14:00</div>
+                        <div class="event-room">Sal: Visätra sportcenter</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

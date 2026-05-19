@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.schedule-container {
+    display: flex;
+    gap: 15px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+/* Tidskolumn */
+.time-column {
+    display: flex;
+    flex-direction: column;
+    width: 80px;
+    flex-shrink: 0;
+}
+
+.time-column .header-cell {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #666;
+    font-size: 0.9em;
+}
+
+.time-slot {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85em;
+    color: #666;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 5px;
+}
+
+/* Veckoschema grid */
+.week-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    flex: 1;
+}
+
+.day-header {
+    grid-column: span 1;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 5px;
+    text-align: center;
+    min-width: 100px;
+}
+
+.day-name {
+    font-size: 0.85em;
+    color: #888;
+    text-transform: lowercase;
+}
+
+.day-number {
+    font-size: 1.6em;
+    color: #333;
+    font-weight: bold;
+}
+
+.day-column {
+    display: grid;
+    grid-template-rows: repeat(9, 60px);
+    gap: 5px;
+    min-width: 150px;
+}
+
+/* Event boxes */
+.event {
+    background-color: #dce4f0;
+    border-left: 4px solid #4a5a7a;
+    border-radius: 4px;
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    font-size: 0.8em;
+    color: #333;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.event-title {
+    font-weight: bold;
+    font-size: 0.85em;
+    color: #1a2a4a;
+    line-height: 1.2;
+}
+
+.event-time {
+    font-size: 0.75em;
+    color: #555;
+    line-height: 1.1;
+}
+
+.event-room {
+    font-size: 0.75em;
+    color: #777;
+    line-height: 1.1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .schedule-container {
+        flex-direction: column;
+    }
+
+    .time-column {
+        width: 100%;
+        flex-direction: row;
+    }
+
+    .time-column .header-cell {
+        height: auto;
+        width: 80px;
+        border-bottom: none;
+        border-right: 2px solid #ddd;
+        margin-bottom: 0;
+        margin-right: 5px;
+    }
+
+    .time-slot {
+        height: auto;
+        width: 80px;
+        margin-bottom: 5px;
+        margin-right: 5px;
+        border-bottom: none;
+        border-right: 1px solid #eee;
+    }
+}
